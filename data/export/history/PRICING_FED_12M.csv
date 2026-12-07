@@ -25,3 +25,4 @@ date,value,source
 2026-12-01,92.6,derived:fed_funds_futures
 2026-12-02,86,derived:fed_funds_futures
 2026-12-03,85,derived:fed_funds_futures
+2026-12-04,79,derived:fed_funds_futures
