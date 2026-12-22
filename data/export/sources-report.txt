@@ -1,270 +1,157 @@
 FAIL  US1Y         refinitiv:US1YT=RR                                 Refinitiv not configured
-OK    US1Y         treasury:1 Yr                                       2992 rows, last 2026-12-18 = 4.7400
-FAIL  US1Y         fred:DGS1                                     https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
+OK    US1Y         treasury:1 Yr                                       2993 rows, last 2026-12-21 = 4.7600
+OK    US1Y         fred:DGS1                                       2992 rows, last 2026-12-18 = 4.7400
 FAIL  US2Y         refinitiv:US2YT=RR                                 Refinitiv not configured
-OK    US2Y         treasury:2 Yr                                       2992 rows, last 2026-12-18 = 4.8100
-FAIL  US2Y         fred:DGS2                                     https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
+OK    US2Y         treasury:2 Yr                                       2993 rows, last 2026-12-21 = 4.8600
+OK    US2Y         fred:DGS2                                       2992 rows, last 2026-12-18 = 4.8100
 FAIL  US2Y         stooq:2usy.b                                   Stooq 2usy.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  US5Y         refinitiv:US5YT=RR                                 Refinitiv not configured
-OK    US5Y         treasury:5 Yr                                       2992 rows, last 2026-12-18 = 4.8200
-FAIL  US5Y         fred:DGS5                                     https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
+OK    US5Y         treasury:5 Yr                                       2993 rows, last 2026-12-21 = 4.8600
+OK    US5Y         fred:DGS5                                       2992 rows, last 2026-12-18 = 4.8200
 FAIL  US5Y         stooq:5usy.b                                   Stooq 5usy.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  US10Y        refinitiv:US10YT=RR                                Refinitiv not configured
-OK    US10Y        treasury:10 Yr                                      2992 rows, last 2026-12-18 = 4.9800
-FAIL  US10Y        fred:DGS10                                    https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
+OK    US10Y        treasury:10 Yr                                      2993 rows, last 2026-12-21 = 5.0200
+OK    US10Y        fred:DGS10                                      2992 rows, last 2026-12-18 = 4.9800
 FAIL  US10Y        stooq:10usy.b                                  Stooq 10usy.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  US30Y        refinitiv:US30YT=RR                                Refinitiv not configured
-OK    US30Y        treasury:30 Yr                                      2992 rows, last 2026-12-18 = 5.3700
-FAIL  US30Y        fred:DGS30                                    https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
+OK    US30Y        treasury:30 Yr                                      2993 rows, last 2026-12-21 = 5.4100
+OK    US30Y        fred:DGS30                                      2992 rows, last 2026-12-18 = 5.3700
 FAIL  US30Y        stooq:30usy.b                                  Stooq 30usy.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  UK2Y         refinitiv:GB2YT=RR                                 Refinitiv not configured
 OK    UK2Y         boe_curve:nominal:2                                  3024 rows, last 2026-12-17 = 4.4828
-OK    UK2Y         cnbc:GB2Y-GB                                     514 rows, last 2026-12-18 = 4.6551
+OK    UK2Y         cnbc:GB2Y-GB                                     513 rows, last 2026-12-21 = 4.6682
 FAIL  UK2Y         stooq:2uky.b                                   Stooq 2uky.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  UK5Y         refinitiv:GB5YT=RR                                 Refinitiv not configured
 OK    UK5Y         boe_curve:nominal:5                                  3024 rows, last 2026-12-17 = 4.6506
-OK    UK5Y         boe:IUDSNPY                                    3023 rows, last 2026-12-16 = 4.5737
+OK    UK5Y         boe:IUDSNPY                                    3024 rows, last 2026-12-17 = 4.6351
 FAIL  UK5Y         stooq:5uky.b                                   Stooq 5uky.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  UK10Y        refinitiv:GB10YT=RR                                Refinitiv not configured
 OK    UK10Y        boe_curve:nominal:10                                 3024 rows, last 2026-12-17 = 5.0402
-OK    UK10Y        boe:IUDMNPY                                    3023 rows, last 2026-12-16 = 4.9287
+OK    UK10Y        boe:IUDMNPY                                    3024 rows, last 2026-12-17 = 5.0000
 FAIL  UK10Y        stooq:10uky.b                                  Stooq 10uky.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  UK30Y        refinitiv:GB30YT=RR                                Refinitiv not configured
 OK    UK30Y        boe_curve:nominal:30                                 2771 rows, last 2026-12-17 = 5.6480
-OK    UK30Y        cnbc:GB30Y-GB                                    517 rows, last 2026-12-18 = 5.5373
+OK    UK30Y        cnbc:GB30Y-GB                                    517 rows, last 2026-12-21 = 5.5639
 FAIL  UK30Y        stooq:30uky.b                                  Stooq 30uky.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  DE2Y         refinitiv:DE2YT=RR                                 Refinitiv not configured
-OK    DE2Y         bundesbank:BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R02XX.R.A.A._Z._Z.A   3038 rows, last 2026-12-18 = 3.0300
-OK    DE2Y         cnbc:DE2Y-DE                                     516 rows, last 2026-12-17 = 3.0814
+OK    DE2Y         bundesbank:BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R02XX.R.A.A._Z._Z.A   3039 rows, last 2026-12-21 = 3.0400
+OK    DE2Y         cnbc:DE2Y-DE                                     514 rows, last 2026-12-17 = 3.0814
 FAIL  DE2Y         stooq:2dey.b                                   Stooq 2dey.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  DE5Y         refinitiv:DE5YT=RR                                 Refinitiv not configured
-OK    DE5Y         bundesbank:BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R05XX.R.A.A._Z._Z.A   3038 rows, last 2026-12-18 = 2.9900
-OK    DE5Y         cnbc:DE5Y-DE                                     513 rows, last 2026-12-15 = 2.9384
+OK    DE5Y         bundesbank:BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R05XX.R.A.A._Z._Z.A   3039 rows, last 2026-12-21 = 3.0100
+OK    DE5Y         cnbc:DE5Y-DE                                     518 rows, last 2026-12-18 = 2.9966
 FAIL  DE5Y         stooq:5dey.b                                   Stooq 5dey.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  DE10Y        refinitiv:DE10YT=RR                                Refinitiv not configured
-OK    DE10Y        bundesbank:BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A   3038 rows, last 2026-12-18 = 3.2500
-OK    DE10Y        cnbc:DE10Y-DE                                    514 rows, last 2026-12-18 = 3.1784
+OK    DE10Y        bundesbank:BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A   3039 rows, last 2026-12-21 = 3.2800
+OK    DE10Y        cnbc:DE10Y-DE                                    519 rows, last 2026-12-21 = 3.2053
 FAIL  DE10Y        stooq:10dey.b                                  Stooq 10dey.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  DE30Y        refinitiv:DE30YT=RR                                Refinitiv not configured
-OK    DE30Y        bundesbank:BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R30XX.R.A.A._Z._Z.A   3038 rows, last 2026-12-18 = 3.7500
-OK    DE30Y        cnbc:DE30Y-DE                                    517 rows, last 2026-12-18 = 3.6356
+OK    DE30Y        bundesbank:BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R30XX.R.A.A._Z._Z.A   3039 rows, last 2026-12-21 = 3.7600
+OK    DE30Y        cnbc:DE30Y-DE                                    517 rows, last 2026-12-21 = 3.6662
 FAIL  DE30Y        stooq:30dey.b                                  Stooq 30dey.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  JP2Y         refinitiv:JP2YT=RR                                 Refinitiv not configured
-OK    JP2Y         mof:2Y                                         2922 rows, last 2026-12-18 = 1.8700
-OK    JP2Y         cnbc:JP2Y-JP                                     494 rows, last 2026-12-18 = 1.8710
+OK    JP2Y         mof:2Y                                         2923 rows, last 2026-12-21 = 1.8710
+OK    JP2Y         cnbc:JP2Y-JP                                     493 rows, last 2026-12-21 = 1.8680
 FAIL  JP2Y         stooq:2jpy.b                                   Stooq 2jpy.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  JP10Y        refinitiv:JP10YT=RR                                Refinitiv not configured
-OK    JP10Y        mof:10Y                                        2922 rows, last 2026-12-18 = 2.7330
-OK    JP10Y        cnbc:JP10Y-JP                                    490 rows, last 2026-12-18 = 2.6950
+OK    JP10Y        mof:10Y                                        2923 rows, last 2026-12-21 = 2.7440
+OK    JP10Y        cnbc:JP10Y-JP                                    492 rows, last 2026-12-21 = 2.7060
 FAIL  JP10Y        stooq:10jpy.b                                  Stooq 10jpy.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  JP30Y        refinitiv:JP30YT=RR                                Refinitiv not configured
-OK    JP30Y        mof:30Y                                        2922 rows, last 2026-12-18 = 3.9530
-OK    JP30Y        cnbc:JP30Y-JP                                    492 rows, last 2026-12-17 = 3.8780
+OK    JP30Y        mof:30Y                                        2923 rows, last 2026-12-21 = 3.9770
+OK    JP30Y        cnbc:JP30Y-JP                                    493 rows, last 2026-12-21 = 3.9350
 FAIL  JP30Y        stooq:30jpy.b                                  Stooq 30jpy.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  JP1Y         refinitiv:JP1YT=RR                                 Refinitiv not configured
-OK    JP1Y         mof:1Y                                         2922 rows, last 2026-12-18 = 1.7620
+OK    JP1Y         mof:1Y                                         2923 rows, last 2026-12-21 = 1.7600
 FAIL  FR10Y        refinitiv:FR10YT=RR                                Refinitiv not configured
-OK    FR10Y        cnbc:FR10Y-FR                                    518 rows, last 2026-12-18 = 4.5242
+OK    FR10Y        cnbc:FR10Y-FR                                    515 rows, last 2026-12-21 = 4.5686
 FAIL  FR10Y        stooq:10fry.b                                  Stooq 10fry.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  IT10Y        refinitiv:IT10YT=RR                                Refinitiv not configured
-OK    IT10Y        cnbc:IT10Y-IT                                    518 rows, last 2026-12-18 = 4.1964
+OK    IT10Y        cnbc:IT10Y-IT                                    515 rows, last 2026-12-21 = 4.2216
 FAIL  IT10Y        stooq:10ity.b                                  Stooq 10ity.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  ES10Y        refinitiv:ES10YT=RR                                Refinitiv not configured
-OK    ES10Y        cnbc:ES10Y-ES                                    518 rows, last 2026-12-18 = 3.7295
+OK    ES10Y        cnbc:ES10Y-ES                                    519 rows, last 2026-12-21 = 3.7571
 FAIL  ES10Y        stooq:10esy.b                                  Stooq 10esy.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  CN10Y        refinitiv:CN10YT=RR                                Refinitiv not configured
-OK    CN10Y        cnbc:CN10Y-CN                                    482 rows, last 2026-12-17 = 1.5500
+OK    CN10Y        cnbc:CN10Y-CN                                    480 rows, last 2026-12-21 = 1.5500
 FAIL  CN10Y        stooq:10cny.b                                  Stooq 10cny.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
-OK    US3M         treasury:3 Mo                                       2992 rows, last 2026-12-18 = 4.4200
-FAIL  US3M         fred:DGS3MO                                   https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
-OK    US6M         treasury:6 Mo                                       2992 rows, last 2026-12-18 = 4.6100
-FAIL  US6M         fred:DGS6MO                                   https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
-2026-12-21 05:30:27 WARNING macrodash.clients.base  https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_3M failed (The read operation timed out); retry 1/2 in 1.6s
-OK    EA_AAA_3M    ecb:YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_3M         3053 rows, last 2026-12-17 = 2.8017
-OK    EA_AAA_6M    ecb:YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_6M         3053 rows, last 2026-12-17 = 2.8882
-2026-12-21 05:31:18 WARNING macrodash.clients.base  https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_1Y failed (The read operation timed out); retry 1/2 in 1.5s
-2026-12-21 05:31:50 WARNING macrodash.clients.base  https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_1Y failed (The read operation timed out); retry 2/2 in 3.3s
-FAIL  EA_AAA_1Y    ecb:YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_1Y       https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_1Y unreachable after 3 attempts: The read operation timed out
-OK    EA_AAA_2Y    ecb:YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y         3053 rows, last 2026-12-17 = 2.9694
-FAIL  US5YBE       fred:T5YIE                                    https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
-FAIL  US10YBE      fred:T10YIE                                   https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
-FAIL  US10YREAL    fred:DFII10                                   https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
+OK    US3M         treasury:3 Mo                                       2993 rows, last 2026-12-21 = 4.4500
+OK    US3M         fred:DGS3MO                                     2992 rows, last 2026-12-18 = 4.4200
+OK    US6M         treasury:6 Mo                                       2993 rows, last 2026-12-21 = 4.6500
+OK    US6M         fred:DGS6MO                                     2992 rows, last 2026-12-18 = 4.6100
+OK    EA_AAA_3M    ecb:YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_3M         3054 rows, last 2026-12-18 = 2.7750
+OK    EA_AAA_6M    ecb:YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_6M         3054 rows, last 2026-12-18 = 2.8666
+OK    EA_AAA_1Y    ecb:YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_1Y         3054 rows, last 2026-12-18 = 2.9547
+OK    EA_AAA_2Y    ecb:YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y         3054 rows, last 2026-12-18 = 2.9694
+OK    US5YBE       fred:T5YIE                                      2993 rows, last 2026-12-21 = 2.1300
+OK    US10YBE      fred:T10YIE                                     2993 rows, last 2026-12-21 = 2.1500
+OK    US10YREAL    fred:DFII10                                     2992 rows, last 2026-12-18 = 2.8400
 OK    UK10YBE      boe_curve:inflation:10                               3024 rows, last 2026-12-17 = 3.1122
 FAIL  UK10YBE      refinitiv:GBBEI10Y=RR                              Refinitiv not configured
 FAIL  DE10YBE      refinitiv:DEBEI10Y=RR                              Refinitiv not configured
 FAIL  JP10YBE      refinitiv:JPYCPI10Y=                               Refinitiv not configured
-FAIL  FED_UPPER    fred:DFEDTARU                                 https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
-FAIL  SOFR         fred:SOFR                                     https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
-FAIL  EFFR         fred:EFFR                                     https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
-OK    BANK_RATE    boe:IUDBEDR                                    3024 rows, last 2026-12-17 = 4.0000
-OK    SONIA        boe:IUDSOIA                                    3023 rows, last 2026-12-16 = 3.9867
-OK    ECB_DFR      ecb:FM/D.U2.EUR.4F.KR.DFR.LEV                  3123 rows, last 2026-12-21 = 2.5000
-OK    ESTR         ecb:EST/B.EU000A2X2A25.WT                      1849 rows, last 2026-12-17 = 2.4430
+OK    FED_UPPER    fred:DFEDTARU                                   3123 rows, last 2026-12-21 = 4.2500
+OK    SOFR         fred:SOFR                                       2176 rows, last 2026-12-18 = 4.1800
+OK    EFFR         fred:EFFR                                       3005 rows, last 2026-12-18 = 4.1400
+OK    BANK_RATE    boe:IUDBEDR                                    3025 rows, last 2026-12-18 = 4.0000
+OK    SONIA        boe:IUDSOIA                                    3024 rows, last 2026-12-17 = 3.9875
+OK    ECB_DFR      ecb:FM/D.U2.EUR.4F.KR.DFR.LEV                  3124 rows, last 2026-12-22 = 2.5000
+OK    ESTR         ecb:EST/B.EU000A2X2A25.WT                      1850 rows, last 2026-12-18 = 2.4470
 FAIL  BOJ_RATE     refinitiv:JPONMU=RR                                Refinitiv not configured
-FAIL  BOJ_RATE     fred:IRSTCI01JPM156N                          https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
+OK    BOJ_RATE     fred:IRSTCI01JPM156N                             102 rows, last 2026-10-01 = 1.2270
 FAIL  DXY          refinitiv:.DXY                                     Refinitiv not configured
-OK    DXY          yahoo:DX-Y.NYB                                   2634 rows, last 2026-12-21 = 106.3370
+OK    DXY          yahoo:DX-Y.NYB                                   2635 rows, last 2026-12-22 = 106.2660
 FAIL  DXY          stooq:dx.f                                     Stooq dx.f: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  EURUSD       refinitiv:EUR=                                     Refinitiv not configured
-OK    EURUSD       yahoo:EURUSD=X                                   2750 rows, last 2026-12-21 = 1.0686
-OK    EURUSD       ecb:EXR/D.USD.EUR.SP00.A                       3064 rows, last 2026-12-18 = 1.0704
+OK    EURUSD       yahoo:EURUSD=X                                   2751 rows, last 2026-12-22 = 1.0689
+OK    EURUSD       ecb:EXR/D.USD.EUR.SP00.A                       3065 rows, last 2026-12-21 = 1.0707
 FAIL  EURUSD       stooq:eurusd                                   Stooq eurusd: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  GBPUSD       refinitiv:GBP=                                     Refinitiv not configured
-OK    GBPUSD       yahoo:GBPUSD=X                                   2750 rows, last 2026-12-21 = 1.2777
+OK    GBPUSD       yahoo:GBPUSD=X                                   2751 rows, last 2026-12-22 = 1.2762
 FAIL  GBPUSD       stooq:gbpusd                                   Stooq gbpusd: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  USDJPY       refinitiv:JPY=                                     Refinitiv not configured
-OK    USDJPY       yahoo:JPY=X                                      2750 rows, last 2026-12-21 = 161.8260
+OK    USDJPY       yahoo:JPY=X                                      2751 rows, last 2026-12-22 = 161.6200
 FAIL  USDJPY       stooq:usdjpy                                   Stooq usdjpy: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  USDCNY       refinitiv:CNY=                                     Refinitiv not configured
-OK    USDCNY       yahoo:CNY=X                                      2749 rows, last 2026-12-21 = 6.7055
+OK    USDCNY       yahoo:CNY=X                                      2750 rows, last 2026-12-22 = 6.7068
 FAIL  USDCNY       stooq:usdcny                                   Stooq usdcny: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  SPX          refinitiv:.SPX                                     Refinitiv not configured
-OK    SPX          yahoo:^GSPC                                      3009 rows, last 2026-12-18 = 7301.3301
+OK    SPX          yahoo:^GSPC                                      3010 rows, last 2026-12-21 = 7349.1602
 FAIL  SPX          stooq:^spx                                     Stooq ^spx: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
-FAIL  SPX          fred:SP500                                    https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
+OK    SPX          fred:SP500                                      2511 rows, last 2026-12-18 = 7301.3300
 FAIL  FTSE         refinitiv:.FTSE                                    Refinitiv not configured
-OK    FTSE         yahoo:^FTSE                                      3024 rows, last 2026-12-18 = 10684.7998
+OK    FTSE         yahoo:^FTSE                                      3025 rows, last 2026-12-21 = 10753.5000
 FAIL  FTSE         stooq:^ukx                                     Stooq ^ukx: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  SX5E         refinitiv:.STOXX50E                                Refinitiv not configured
-OK    SX5E         yahoo:^STOXX50E                                  3008 rows, last 2026-12-18 = 6120.5898
+OK    SX5E         yahoo:^STOXX50E                                  3009 rows, last 2026-12-21 = 6160.2598
 FAIL  SX5E         stooq:^stx                                     Stooq ^stx: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  NKY          refinitiv:.N225                                    Refinitiv not configured
-OK    NKY          yahoo:^N225                                      2923 rows, last 2026-12-21 = 61483.4805
+OK    NKY          yahoo:^N225                                      2924 rows, last 2026-12-22 = 61163.7383
 FAIL  NKY          stooq:^nkx                                     Stooq ^nkx: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
-FAIL  NKY          fred:NIKKEI225                                https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
+OK    NKY          fred:NIKKEI225                                  2923 rows, last 2026-12-21 = 61438.7600
 FAIL  CSI300       refinitiv:.CSI300                                  Refinitiv not configured
-OK    CSI300       yahoo:000300.SS                                     1 rows, last 2026-12-21 = 3993.3582
-OK    CSI300       cnbc:.CSI300                                     483 rows, last 2026-12-18 = 3990.6961
-OK    VIX          yahoo:^VIX                                       3012 rows, last 2026-12-18 = 17.3900
-FAIL  VIX          fred:VIXCLS                                   https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
+OK    CSI300       yahoo:000300.SS                                     1 rows, last 2026-12-22 = 3952.9390
+OK    CSI300       cnbc:.CSI300                                     484 rows, last 2026-12-21 = 3987.4563
+OK    VIX          yahoo:^VIX                                       3013 rows, last 2026-12-21 = 17.0000
+OK    VIX          fred:VIXCLS                                     3043 rows, last 2026-12-18 = 17.3900
 FAIL  BRENT        refinitiv:LCOc1                                    Refinitiv not configured
-OK    BRENT        yahoo:BZ=F                                       2634 rows, last 2026-12-21 = 88.2300
+OK    BRENT        yahoo:BZ=F                                       2635 rows, last 2026-12-22 = 88.3300
 FAIL  BRENT        eia:PET.RBRTE.D                              EIA_API_KEY not set
-FAIL  BRENT        fred:DCOILBRENTEU                             https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
+OK    BRENT        fred:DCOILBRENTEU                               3036 rows, last 2026-12-15 = 83.3300
 FAIL  WTI          refinitiv:CLc1                                     Refinitiv not configured
-OK    WTI          yahoo:CL=F                                       2633 rows, last 2026-12-21 = 81.2100
+OK    WTI          yahoo:CL=F                                       2634 rows, last 2026-12-22 = 81.4000
 FAIL  WTI          eia:PET.RWTC.D                               EIA_API_KEY not set
-FAIL  WTI          fred:DCOILWTICO                               https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
+OK    WTI          fred:DCOILWTICO                                 2985 rows, last 2026-12-15 = 77.7300
 FAIL  GOLD         refinitiv:XAU=                                     Refinitiv not configured
-OK    GOLD         yahoo:GC=F                                       2633 rows, last 2026-12-21 = 3678.3000
+OK    GOLD         yahoo:GC=F                                       2634 rows, last 2026-12-22 = 3622.8999
 FAIL  GOLD         stooq:xauusd                                   Stooq xauusd: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  COPPER       refinitiv:HGc1                                     Refinitiv not configured
-OK    COPPER       yahoo:HG=F                                       2633 rows, last 2026-12-21 = 5.5185
+OK    COPPER       yahoo:HG=F                                       2634 rows, last 2026-12-22 = 5.4790
 FAIL  TTF          refinitiv:TRNLTTFMc1                               Refinitiv not configured
-OK    TTF          yahoo:TTF=F                                      2019 rows, last 2026-12-18 = 71.6940
-FAIL  US_IG_OAS    fred:BAMLC0A0CM                               https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
-FAIL  US_HY_OAS    fred:BAMLH0A0HYM2                             https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
-FAIL  EU_HY_OAS    fred:BAMLHE00EHYIOAS                          https://fred.stlouisfed.org/graph/fredgraph.csv -> HTTP 403: <HTML><HEAD>
-<TITLE>Access Denied</TITLE>
-</HEAD><BODY>
-<H1>Access Denied</H1>
- 
-You don't have per
+OK    TTF          yahoo:TTF=F                                      2020 rows, last 2026-12-21 = 68.4200
+OK    US_IG_OAS    fred:BAMLC0A0CM                                  772 rows, last 2026-12-18 = 0.9700
+OK    US_HY_OAS    fred:BAMLH0A0HYM2                                773 rows, last 2026-12-18 = 3.6500
+OK    EU_HY_OAS    fred:BAMLHE00EHYIOAS                             773 rows, last 2026-12-18 = 3.6000
 OK    UK_CREDIT    yahoo:SLXX.L                                     3023 rows, last 2026-12-17 = 118.0600
 FAIL  JP_CREDIT    refinitiv:ITRAXX-JAPAN=                            Refinitiv not configured
 FAIL  CN_CREDIT    refinitiv:ITRAXX-ASIAXJ=                           Refinitiv not configured
