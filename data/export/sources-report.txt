@@ -1,25 +1,25 @@
 FAIL  US1Y         refinitiv:US1YT=RR                                 Refinitiv not configured
-OK    US1Y         treasury:1 Yr                                       2997 rows, last 2026-12-28 = 4.7500
-OK    US1Y         fred:DGS1                                       2996 rows, last 2026-12-24 = 4.7700
+OK    US1Y         treasury:1 Yr                                       2998 rows, last 2026-12-29 = 4.7500
+OK    US1Y         fred:DGS1                                       2997 rows, last 2026-12-28 = 4.7500
 FAIL  US2Y         refinitiv:US2YT=RR                                 Refinitiv not configured
-OK    US2Y         treasury:2 Yr                                       2997 rows, last 2026-12-28 = 4.8500
-OK    US2Y         fred:DGS2                                       2996 rows, last 2026-12-24 = 4.8500
+OK    US2Y         treasury:2 Yr                                       2998 rows, last 2026-12-29 = 4.8500
+OK    US2Y         fred:DGS2                                       2997 rows, last 2026-12-28 = 4.8500
 FAIL  US2Y         stooq:2usy.b                                   Stooq 2usy.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  US5Y         refinitiv:US5YT=RR                                 Refinitiv not configured
-OK    US5Y         treasury:5 Yr                                       2997 rows, last 2026-12-28 = 4.8700
-OK    US5Y         fred:DGS5                                       2996 rows, last 2026-12-24 = 4.8600
+OK    US5Y         treasury:5 Yr                                       2998 rows, last 2026-12-29 = 4.8900
+OK    US5Y         fred:DGS5                                       2997 rows, last 2026-12-28 = 4.8700
 FAIL  US5Y         stooq:5usy.b                                   Stooq 5usy.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  US10Y        refinitiv:US10YT=RR                                Refinitiv not configured
-OK    US10Y        treasury:10 Yr                                      2997 rows, last 2026-12-28 = 5.0400
-OK    US10Y        fred:DGS10                                      2996 rows, last 2026-12-24 = 5.0400
+OK    US10Y        treasury:10 Yr                                      2998 rows, last 2026-12-29 = 5.0700
+OK    US10Y        fred:DGS10                                      2997 rows, last 2026-12-28 = 5.0400
 FAIL  US10Y        stooq:10usy.b                                  Stooq 10usy.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  US30Y        refinitiv:US30YT=RR                                Refinitiv not configured
-OK    US30Y        treasury:30 Yr                                      2997 rows, last 2026-12-28 = 5.4400
-OK    US30Y        fred:DGS30                                      2996 rows, last 2026-12-24 = 5.4300
+OK    US30Y        treasury:30 Yr                                      2998 rows, last 2026-12-29 = 5.4600
+OK    US30Y        fred:DGS30                                      2997 rows, last 2026-12-28 = 5.4400
 FAIL  US30Y        stooq:30usy.b                                  Stooq 30usy.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  UK2Y         refinitiv:GB2YT=RR                                 Refinitiv not configured
 OK    UK2Y         boe_curve:nominal:2                                  3024 rows, last 2026-12-17 = 4.4828
-OK    UK2Y         cnbc:GB2Y-GB                                     517 rows, last 2026-12-28 = 4.6601
+OK    UK2Y         cnbc:GB2Y-GB                                     517 rows, last 2026-12-29 = 4.6927
 FAIL  UK2Y         stooq:2uky.b                                   Stooq 2uky.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  UK5Y         refinitiv:GB5YT=RR                                 Refinitiv not configured
 OK    UK5Y         boe_curve:nominal:5                                  3024 rows, last 2026-12-17 = 4.6506
@@ -31,127 +31,127 @@ OK    UK10Y        boe:IUDMNPY                                    3024 rows, las
 FAIL  UK10Y        stooq:10uky.b                                  Stooq 10uky.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  UK30Y        refinitiv:GB30YT=RR                                Refinitiv not configured
 OK    UK30Y        boe_curve:nominal:30                                 2771 rows, last 2026-12-17 = 5.6480
-OK    UK30Y        cnbc:GB30Y-GB                                    519 rows, last 2026-12-28 = 5.5552
+OK    UK30Y        cnbc:GB30Y-GB                                    516 rows, last 2026-12-29 = 5.6231
 FAIL  UK30Y        stooq:30uky.b                                  Stooq 30uky.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  DE2Y         refinitiv:DE2YT=RR                                 Refinitiv not configured
-OK    DE2Y         bundesbank:BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R02XX.R.A.A._Z._Z.A   3042 rows, last 2026-12-28 = 3.0700
-OK    DE2Y         cnbc:DE2Y-DE                                     514 rows, last 2026-12-28 = 3.0734
+OK    DE2Y         bundesbank:BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R02XX.R.A.A._Z._Z.A   3043 rows, last 2026-12-29 = 3.1000
+OK    DE2Y         cnbc:DE2Y-DE                                     516 rows, last 2026-12-29 = 3.0910
 FAIL  DE2Y         stooq:2dey.b                                   Stooq 2dey.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  DE5Y         refinitiv:DE5YT=RR                                 Refinitiv not configured
-OK    DE5Y         bundesbank:BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R05XX.R.A.A._Z._Z.A   3042 rows, last 2026-12-28 = 3.0700
-OK    DE5Y         cnbc:DE5Y-DE                                     515 rows, last 2026-12-28 = 3.0588
+OK    DE5Y         bundesbank:BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R05XX.R.A.A._Z._Z.A   3043 rows, last 2026-12-29 = 3.1100
+OK    DE5Y         cnbc:DE5Y-DE                                     515 rows, last 2026-12-29 = 3.0832
 FAIL  DE5Y         stooq:5dey.b                                   Stooq 5dey.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  DE10Y        refinitiv:DE10YT=RR                                Refinitiv not configured
-OK    DE10Y        bundesbank:BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A   3042 rows, last 2026-12-28 = 3.3600
-OK    DE10Y        cnbc:DE10Y-DE                                    514 rows, last 2026-12-28 = 3.2525
+OK    DE10Y        bundesbank:BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A   3043 rows, last 2026-12-29 = 3.4000
+OK    DE10Y        cnbc:DE10Y-DE                                    513 rows, last 2026-12-28 = 3.2525
 FAIL  DE10Y        stooq:10dey.b                                  Stooq 10dey.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  DE30Y        refinitiv:DE30YT=RR                                Refinitiv not configured
-OK    DE30Y        bundesbank:BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R30XX.R.A.A._Z._Z.A   3042 rows, last 2026-12-28 = 3.8500
-OK    DE30Y        cnbc:DE30Y-DE                                    516 rows, last 2026-12-28 = 3.7224
+OK    DE30Y        bundesbank:BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R30XX.R.A.A._Z._Z.A   3043 rows, last 2026-12-29 = 3.9000
+OK    DE30Y        cnbc:DE30Y-DE                                    515 rows, last 2026-12-28 = 3.7224
 FAIL  DE30Y        stooq:30dey.b                                  Stooq 30dey.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  JP2Y         refinitiv:JP2YT=RR                                 Refinitiv not configured
 OK    JP2Y         mof:2Y                                         2927 rows, last 2026-12-25 = 1.8920
-OK    JP2Y         cnbc:JP2Y-JP                                     494 rows, last 2026-12-28 = 1.8980
+OK    JP2Y         cnbc:JP2Y-JP                                     495 rows, last 2026-12-29 = 1.9190
 FAIL  JP2Y         stooq:2jpy.b                                   Stooq 2jpy.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  JP10Y        refinitiv:JP10YT=RR                                Refinitiv not configured
 OK    JP10Y        mof:10Y                                        2927 rows, last 2026-12-25 = 2.7650
-OK    JP10Y        cnbc:JP10Y-JP                                    492 rows, last 2026-12-28 = 2.7200
+OK    JP10Y        cnbc:JP10Y-JP                                    492 rows, last 2026-12-29 = 2.7790
 FAIL  JP10Y        stooq:10jpy.b                                  Stooq 10jpy.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  JP30Y        refinitiv:JP30YT=RR                                Refinitiv not configured
 OK    JP30Y        mof:30Y                                        2927 rows, last 2026-12-25 = 4.0320
-OK    JP30Y        cnbc:JP30Y-JP                                    493 rows, last 2026-12-28 = 4.0260
+OK    JP30Y        cnbc:JP30Y-JP                                    493 rows, last 2026-12-29 = 4.0840
 FAIL  JP30Y        stooq:30jpy.b                                  Stooq 30jpy.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  JP1Y         refinitiv:JP1YT=RR                                 Refinitiv not configured
 OK    JP1Y         mof:1Y                                         2927 rows, last 2026-12-25 = 1.7790
 FAIL  FR10Y        refinitiv:FR10YT=RR                                Refinitiv not configured
-OK    FR10Y        cnbc:FR10Y-FR                                    514 rows, last 2026-12-28 = 4.7102
+OK    FR10Y        cnbc:FR10Y-FR                                    518 rows, last 2026-12-29 = 4.7077
 FAIL  FR10Y        stooq:10fry.b                                  Stooq 10fry.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  IT10Y        refinitiv:IT10YT=RR                                Refinitiv not configured
-OK    IT10Y        cnbc:IT10Y-IT                                    519 rows, last 2026-12-28 = 4.3146
+OK    IT10Y        cnbc:IT10Y-IT                                    520 rows, last 2026-12-29 = 4.3606
 FAIL  IT10Y        stooq:10ity.b                                  Stooq 10ity.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  ES10Y        refinitiv:ES10YT=RR                                Refinitiv not configured
-OK    ES10Y        cnbc:ES10Y-ES                                    518 rows, last 2026-12-28 = 3.8223
+OK    ES10Y        cnbc:ES10Y-ES                                    518 rows, last 2026-12-29 = 3.8557
 FAIL  ES10Y        stooq:10esy.b                                  Stooq 10esy.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  CN10Y        refinitiv:CN10YT=RR                                Refinitiv not configured
-OK    CN10Y        cnbc:CN10Y-CN                                    480 rows, last 2026-12-28 = 1.5480
+OK    CN10Y        cnbc:CN10Y-CN                                    480 rows, last 2026-12-29 = 1.5430
 FAIL  CN10Y        stooq:10cny.b                                  Stooq 10cny.b: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
-OK    US3M         treasury:3 Mo                                       2997 rows, last 2026-12-28 = 4.5000
-OK    US3M         fred:DGS3MO                                     2996 rows, last 2026-12-24 = 4.4600
-OK    US6M         treasury:6 Mo                                       2997 rows, last 2026-12-28 = 4.6400
-OK    US6M         fred:DGS6MO                                     2996 rows, last 2026-12-24 = 4.6600
-OK    EA_AAA_3M    ecb:YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_3M         3058 rows, last 2026-12-24 = 2.8419
-OK    EA_AAA_6M    ecb:YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_6M         3058 rows, last 2026-12-24 = 2.9217
-OK    EA_AAA_1Y    ecb:YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_1Y         3058 rows, last 2026-12-24 = 3.0014
-OK    EA_AAA_2Y    ecb:YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y         3058 rows, last 2026-12-24 = 3.0220
-OK    US5YBE       fred:T5YIE                                      2997 rows, last 2026-12-28 = 2.1700
-OK    US10YBE      fred:T10YIE                                     2997 rows, last 2026-12-28 = 2.1700
-OK    US10YREAL    fred:DFII10                                     2996 rows, last 2026-12-24 = 2.8700
+OK    US3M         treasury:3 Mo                                       2998 rows, last 2026-12-29 = 4.4700
+OK    US3M         fred:DGS3MO                                     2997 rows, last 2026-12-28 = 4.5000
+OK    US6M         treasury:6 Mo                                       2998 rows, last 2026-12-29 = 4.6300
+OK    US6M         fred:DGS6MO                                     2997 rows, last 2026-12-28 = 4.6400
+OK    EA_AAA_3M    ecb:YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_3M         3059 rows, last 2026-12-28 = 2.8323
+OK    EA_AAA_6M    ecb:YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_6M         3059 rows, last 2026-12-28 = 2.9027
+OK    EA_AAA_1Y    ecb:YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_1Y         3059 rows, last 2026-12-28 = 2.9767
+OK    EA_AAA_2Y    ecb:YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y         3059 rows, last 2026-12-28 = 3.0050
+OK    US5YBE       fred:T5YIE                                      2998 rows, last 2026-12-29 = 2.1600
+OK    US10YBE      fred:T10YIE                                     2998 rows, last 2026-12-29 = 2.1800
+OK    US10YREAL    fred:DFII10                                     2997 rows, last 2026-12-28 = 2.8700
 OK    UK10YBE      boe_curve:inflation:10                               3024 rows, last 2026-12-17 = 3.1122
 FAIL  UK10YBE      refinitiv:GBBEI10Y=RR                              Refinitiv not configured
 FAIL  DE10YBE      refinitiv:DEBEI10Y=RR                              Refinitiv not configured
 FAIL  JP10YBE      refinitiv:JPYCPI10Y=                               Refinitiv not configured
-OK    FED_UPPER    fred:DFEDTARU                                   3128 rows, last 2026-12-28 = 4.2500
-OK    SOFR         fred:SOFR                                       2180 rows, last 2026-12-24 = 4.2200
-OK    EFFR         fred:EFFR                                       3009 rows, last 2026-12-24 = 4.1400
-OK    BANK_RATE    boe:IUDBEDR                                    3028 rows, last 2026-12-23 = 4.0000
-OK    SONIA        boe:IUDSOIA                                    3027 rows, last 2026-12-22 = 3.9848
-OK    ECB_DFR      ecb:FM/D.U2.EUR.4F.KR.DFR.LEV                  3129 rows, last 2026-12-29 = 2.7500
-OK    ESTR         ecb:EST/B.EU000A2X2A25.WT                      1854 rows, last 2026-12-24 = 2.7070
+OK    FED_UPPER    fred:DFEDTARU                                   3129 rows, last 2026-12-29 = 4.2500
+OK    SOFR         fred:SOFR                                       2181 rows, last 2026-12-28 = 4.2200
+OK    EFFR         fred:EFFR                                       3010 rows, last 2026-12-28 = 4.1400
+OK    BANK_RATE    boe:IUDBEDR                                    3029 rows, last 2026-12-24 = 4.0000
+OK    SONIA        boe:IUDSOIA                                    3028 rows, last 2026-12-23 = 3.9855
+OK    ECB_DFR      ecb:FM/D.U2.EUR.4F.KR.DFR.LEV                  3130 rows, last 2026-12-30 = 2.7500
+OK    ESTR         ecb:EST/B.EU000A2X2A25.WT                      1855 rows, last 2026-12-28 = 2.7050
 FAIL  BOJ_RATE     refinitiv:JPONMU=RR                                Refinitiv not configured
 OK    BOJ_RATE     fred:IRSTCI01JPM156N                             102 rows, last 2026-10-01 = 1.2270
 FAIL  DXY          refinitiv:.DXY                                     Refinitiv not configured
-OK    DXY          yahoo:DX-Y.NYB                                   2639 rows, last 2026-12-29 = 106.4490
+OK    DXY          yahoo:DX-Y.NYB                                   2640 rows, last 2026-12-30 = 106.7700
 FAIL  DXY          stooq:dx.f                                     Stooq dx.f: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  EURUSD       refinitiv:EUR=                                     Refinitiv not configured
-OK    EURUSD       yahoo:EURUSD=X                                   2755 rows, last 2026-12-29 = 1.0671
-OK    EURUSD       ecb:EXR/D.USD.EUR.SP00.A                       3069 rows, last 2026-12-28 = 1.0677
+OK    EURUSD       yahoo:EURUSD=X                                   2756 rows, last 2026-12-30 = 1.0628
+OK    EURUSD       ecb:EXR/D.USD.EUR.SP00.A                       3070 rows, last 2026-12-29 = 1.0662
 FAIL  EURUSD       stooq:eurusd                                   Stooq eurusd: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  GBPUSD       refinitiv:GBP=                                     Refinitiv not configured
-OK    GBPUSD       yahoo:GBPUSD=X                                   2755 rows, last 2026-12-29 = 1.2780
+OK    GBPUSD       yahoo:GBPUSD=X                                   2756 rows, last 2026-12-30 = 1.2729
 FAIL  GBPUSD       stooq:gbpusd                                   Stooq gbpusd: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  USDJPY       refinitiv:JPY=                                     Refinitiv not configured
-OK    USDJPY       yahoo:JPY=X                                      2755 rows, last 2026-12-29 = 162.7540
+OK    USDJPY       yahoo:JPY=X                                      2756 rows, last 2026-12-30 = 162.4960
 FAIL  USDJPY       stooq:usdjpy                                   Stooq usdjpy: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  USDCNY       refinitiv:CNY=                                     Refinitiv not configured
-OK    USDCNY       yahoo:CNY=X                                      2754 rows, last 2026-12-29 = 6.6726
+OK    USDCNY       yahoo:CNY=X                                      2755 rows, last 2026-12-30 = 6.6632
 FAIL  USDCNY       stooq:usdcny                                   Stooq usdcny: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  SPX          refinitiv:.SPX                                     Refinitiv not configured
-OK    SPX          yahoo:^GSPC                                      3014 rows, last 2026-12-28 = 7418.9702
+OK    SPX          yahoo:^GSPC                                      3015 rows, last 2026-12-29 = 7393.3999
 FAIL  SPX          stooq:^spx                                     Stooq ^spx: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
-OK    SPX          fred:SP500                                      2511 rows, last 2026-12-24 = 7430.9300
+OK    SPX          fred:SP500                                      2512 rows, last 2026-12-29 = 7393.4000
 FAIL  FTSE         refinitiv:.FTSE                                    Refinitiv not configured
-OK    FTSE         yahoo:^FTSE                                      3028 rows, last 2026-12-24 = 10938.0000
+OK    FTSE         yahoo:^FTSE                                      3029 rows, last 2026-12-29 = 10945.5000
 FAIL  FTSE         stooq:^ukx                                     Stooq ^ukx: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  SX5E         refinitiv:.STOXX50E                                Refinitiv not configured
-OK    SX5E         yahoo:^STOXX50E                                  3012 rows, last 2026-12-28 = 6290.6401
+OK    SX5E         yahoo:^STOXX50E                                  3013 rows, last 2026-12-29 = 6296.8799
 FAIL  SX5E         stooq:^stx                                     Stooq ^stx: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  NKY          refinitiv:.N225                                    Refinitiv not configured
-OK    NKY          yahoo:^N225                                      2929 rows, last 2026-12-29 = 60602.7695
+OK    NKY          yahoo:^N225                                      2930 rows, last 2026-12-30 = 61022.9492
 FAIL  NKY          stooq:^nkx                                     Stooq ^nkx: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
-OK    NKY          fred:NIKKEI225                                  2928 rows, last 2026-12-28 = 59947.2700
+OK    NKY          fred:NIKKEI225                                  2929 rows, last 2026-12-29 = 60755.8100
 FAIL  CSI300       refinitiv:.CSI300                                  Refinitiv not configured
-OK    CSI300       yahoo:000300.SS                                     1 rows, last 2026-12-29 = 3913.2095
-OK    CSI300       cnbc:.CSI300                                     484 rows, last 2026-12-28 = 3899.9587
-OK    VIX          yahoo:^VIX                                       3017 rows, last 2026-12-28 = 15.4300
-OK    VIX          fred:VIXCLS                                     3047 rows, last 2026-12-24 = 14.8200
+OK    CSI300       yahoo:000300.SS                                     1 rows, last 2026-12-30 = 3935.1003
+OK    CSI300       cnbc:.CSI300                                     484 rows, last 2026-12-29 = 3912.0072
+OK    VIX          yahoo:^VIX                                       3018 rows, last 2026-12-29 = 15.5500
+OK    VIX          fred:VIXCLS                                     3048 rows, last 2026-12-28 = 15.4300
 FAIL  BRENT        refinitiv:LCOc1                                    Refinitiv not configured
-OK    BRENT        yahoo:BZ=F                                       2639 rows, last 2026-12-29 = 89.0000
+OK    BRENT        yahoo:BZ=F                                       2640 rows, last 2026-12-30 = 86.4800
 FAIL  BRENT        eia:PET.RBRTE.D                              EIA_API_KEY not set
 OK    BRENT        fred:DCOILBRENTEU                               3041 rows, last 2026-12-22 = 93.0500
 FAIL  WTI          refinitiv:CLc1                                     Refinitiv not configured
-OK    WTI          yahoo:CL=F                                       2638 rows, last 2026-12-29 = 80.9000
+OK    WTI          yahoo:CL=F                                       2639 rows, last 2026-12-30 = 78.3700
 FAIL  WTI          eia:PET.RWTC.D                               EIA_API_KEY not set
 OK    WTI          fred:DCOILWTICO                                 2990 rows, last 2026-12-22 = 86.6400
 FAIL  GOLD         refinitiv:XAU=                                     Refinitiv not configured
-OK    GOLD         yahoo:GC=F                                       2638 rows, last 2026-12-29 = 3626.2000
+OK    GOLD         yahoo:GC=F                                       2639 rows, last 2026-12-30 = 3573.6001
 FAIL  GOLD         stooq:xauusd                                   Stooq xauusd: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="no
 FAIL  COPPER       refinitiv:HGc1                                     Refinitiv not configured
-OK    COPPER       yahoo:HG=F                                       2638 rows, last 2026-12-29 = 5.4735
+OK    COPPER       yahoo:HG=F                                       2639 rows, last 2026-12-30 = 5.4690
 FAIL  TTF          refinitiv:TRNLTTFMc1                               Refinitiv not configured
-OK    TTF          yahoo:TTF=F                                      2024 rows, last 2026-12-28 = 66.7480
-OK    US_IG_OAS    fred:BAMLC0A0CM                                  772 rows, last 2026-12-24 = 0.9600
-OK    US_HY_OAS    fred:BAMLH0A0HYM2                                773 rows, last 2026-12-24 = 3.5300
-OK    EU_HY_OAS    fred:BAMLHE00EHYIOAS                             773 rows, last 2026-12-24 = 3.5200
-OK    UK_CREDIT    yahoo:SLXX.L                                     3027 rows, last 2026-12-24 = 118.5900
+OK    TTF          yahoo:TTF=F                                      2025 rows, last 2026-12-29 = 64.0140
+OK    US_IG_OAS    fred:BAMLC0A0CM                                  772 rows, last 2026-12-28 = 0.9600
+OK    US_HY_OAS    fred:BAMLH0A0HYM2                                773 rows, last 2026-12-28 = 3.5200
+OK    EU_HY_OAS    fred:BAMLHE00EHYIOAS                             773 rows, last 2026-12-28 = 3.5000
+OK    UK_CREDIT    yahoo:SLXX.L                                     3028 rows, last 2026-12-29 = 118.2650
 FAIL  JP_CREDIT    refinitiv:ITRAXX-JAPAN=                            Refinitiv not configured
 FAIL  CN_CREDIT    refinitiv:ITRAXX-ASIAXJ=                           Refinitiv not configured
